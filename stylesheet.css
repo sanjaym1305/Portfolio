@@ -1,0 +1,81 @@
+body{
+    font-family:'Poppins', arial;
+    margin:0;
+    animation: gradientMove 5s ease infinite;
+    background: linear-gradient(135deg,#74ebdf, #9face6, #fbc2e1);
+    background-size: 300% 300%;
+}
+
+#title{
+    margin:0;
+    font-size:30px;
+}
+.subtitle{
+    margin-top:13px;
+    font-weight:400;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+
+.header{
+    color:white;
+    text-align:center;
+    padding: 50px 20px;
+    background: linear-gradient(to right,#1565b0, #42a5f3);
+
+}
+
+.card{
+    padding:25px;
+    margin: 30px auto;
+    background:white;
+    width: 90%;
+    border-radius: 20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+.center{
+text-align:center;
+}
+.text{
+    line-height:1.5;
+    color:#42a5f3;
+
+}
+
+img{
+    height:150px;
+    width: 150px;
+    object-fit:cover;
+    border:5px solid #1565b0;
+    margin-top:10px
+}
+
+ul{
+    padding-left: 25px;
+}
+lin{
+
+    text-decoration:none;
+    font-weight:400;
+    color:#9face6;
+    transition: 0.5s;
+
+}
+
+lin:hover{
+    text-decoration: underline;
+    color: #813fb3
+}
+
+
